@@ -11,6 +11,9 @@
 
 ![(50E@KGX)(}{T(R3CSMSOZ2](https://github.com/yigao/NFShmServer/assets/5827943/56069de7-5d74-4502-a390-da5a53c46410)
 
+4. 配置好plugin.lua, 如果你要使用AllServer模式(整个分布式服务器在一个进程里运行),确保AllServer里的配置没有问题:
+ 打开NFMasterServerPlugin, NFRouteServerPlugin, NFProxyServerPlugin, NFProxyClinetPlugin的注释
+![7YV$ `)~T72G8QFXNE`RRIL](https://github.com/yigao/NFShmServer/assets/5827943/d68d92cd-76c6-4c9f-bf0e-4ad1ed54b419)
 
 
 ### Linux环境(Centos7)
@@ -22,6 +25,14 @@
 
 ![RQK)3GYB1C1LJ1}9F7V9T39](https://github.com/yigao/NFShmServer/assets/5827943/4c9db900-e77b-473f-9327-eb9f390705b8)
 
-3. 执行创建出来的Start.sh用来开启所有服务器
+3. 执行创建出来的Start.sh用来开启所有服务器, Stop.sh脚本用来关闭所有服务器，Alllog.sh用来查看所有服务器的日志
 
 ![MJ8Z9J`C%DE6F1FCM~L8UKW](https://github.com/yigao/NFShmServer/assets/5827943/0911b195-b533-41bc-a8b4-963a42fcff7f)
+
+4. 除了使用CreateScript.sh来创建脚本分布式运行外，你也可以合并分布式服务器，分布式合一，整个分布式的主进程主线程合一，在一个进程里运行，方便调试，开发：
+执行./NFPluginLoader --Server=AllServer --ID=1.13.1.1 --Config=../../Config/Fish --Plugin=../../FishBusPlugin --restart
+如果有App Finish All Task, App Inited Success..............的输出，说明所有启动成功
+
+![P(9$M( {G67XA}C2M$BXK V](https://github.com/yigao/NFShmServer/assets/5827943/34b7aea3-0e35-4fd0-aa23-f61bab23441c)
+
+
