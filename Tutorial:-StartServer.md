@@ -3,8 +3,6 @@
 1. 找到Install/FishBusPlugin配置目录，有一系列lua配置文件， 打开Common.lua文件:
 
 ![FishBusPlugin](https://github.com/yigao/NFShmServer/assets/5827943/f5f19a03-00d4-476f-b35d-efefa83a6462)
-
-
 2. 配置好外网IP：NF_EXTER_SERVER_IP(你的服务器的外网IP， 如果你不需要外网IP，填写内网IP或者127.0.0.1）
 
 ![` 4{}RC3YL1B%)LW9LX8A4W](https://github.com/yigao/NFShmServer/assets/5827943/fbce6c2d-a0b5-4c82-8b6c-80354495dc30)
@@ -22,3 +20,8 @@
 
 2. 执行CreateScript.sh脚本，会创建整个分布式服务器的执行脚本。
 
+![RQK)3GYB1C1LJ1}9F7V9T39](https://github.com/yigao/NFShmServer/assets/5827943/4c9db900-e77b-473f-9327-eb9f390705b8)
+
+3. 执行创建出来的Start.sh用来开启所有服务器
+
+![MJ8Z9J`C%DE6F1FCM~L8UKW](https://github.com/yigao/NFShmServer/assets/5827943/0911b195-b533-41bc-a8b4-963a42fcff7f)
