@@ -1,1 +1,24 @@
-1
+# 以Debug为例
+## 首先配置好服务器
+1. 找到Install/FishBusPlugin配置目录，有一系列lua配置文件， 打开Common.lua文件:
+
+![FishBusPlugin](https://github.com/yigao/NFShmServer/assets/5827943/f5f19a03-00d4-476f-b35d-efefa83a6462)
+
+
+2. 配置好外网IP：NF_EXTER_SERVER_IP(你的服务器的外网IP， 如果你不需要外网IP，填写内网IP或者127.0.0.1）
+
+![` 4{}RC3YL1B%)LW9LX8A4W](https://github.com/yigao/NFShmServer/assets/5827943/fbce6c2d-a0b5-4c82-8b6c-80354495dc30)
+
+3. 配置好数据库IP，RedisIp(可以不修改)
+
+![(50E@KGX)(}{T(R3CSMSOZ2](https://github.com/yigao/NFShmServer/assets/5827943/56069de7-5d74-4502-a390-da5a53c46410)
+
+
+
+### Linux环境(Centos7)
+1. cd Install/Bin/Dynamic_Debug 会看到编译出来的so文件，以及NFPluginLoader加载程序
+
+![2O96HG6J@C% XN8 2DJ6W(B](https://github.com/yigao/NFShmServer/assets/5827943/3d24ad30-4c1d-4be0-a9ea-78371696b80a)
+
+2. 执行CreateScript.sh脚本，会创建整个分布式服务器的执行脚本。
+
