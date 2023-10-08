@@ -35,4 +35,5 @@
 
 ![P(9$M( {G67XA}C2M$BXK V](https://github.com/yigao/NFShmServer/assets/5827943/34b7aea3-0e35-4fd0-aa23-f61bab23441c)
 
-
+### Windows环境(vs2017以上版本)
+ 在Install/Bin/Debug目录下，有一个rund_allserver.bat脚本，点击启动即可
