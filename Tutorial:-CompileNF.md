@@ -21,3 +21,6 @@ Run _**build_dynamic_debug.sh**_ to build Debug of NFShmServer
  编译后的可执行文件在Install/Bin/Dynamic_Release目录下
 
 # windows(vs2017上版本)编译服务器:
+vs2017以上版本的编辑器，使用cmake工程的方式，打开项目，点击全部编译即可。
+
+编译后的文件在Install/Bin/Debug/目录下，会有一个NFFishLoader.exe
