@@ -9,7 +9,7 @@ Welcome to the NFShmServer wiki!
 * [**Tutorial 3: 添加新的so文件**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-AddNewSo)
 * [**Tutorial 4: 添加module开发功能，并执行so热更**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-AddModule)
 * [**Tutorial 5: 添加共享内存代码，并热更**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-AddShmCode)
-* [**Tutorial 5: 添加lua代码，并热更**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-AddLuaCode)
+* [**Tutorial 6: 添加lua代码，并热更**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-AddLuaCode)
 
 **unity3d捕鱼demo**:
 
