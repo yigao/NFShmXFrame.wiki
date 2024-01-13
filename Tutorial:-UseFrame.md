@@ -14,6 +14,10 @@
 
 ## 最简单的执行
   * cd Install/Bin/Dynamic_Debug  跳到目录Install/Bin/Dynamic_Debug
-  * ./NFPluginLoader --Plugin=../../TutorialPlugin --Server=TutorialAllServer --ID=1.13.2.3
+  * ./NFPluginLoader --Plugin=../../TutorialPlugin --Server=TutorialAllServer --ID=1.13.2.3 
+    TutorialPlugin是lua引擎配置的目录，TutorialAllServer是引擎配置Plugin.lua里要加载的配置，如下图，本次只加载了NFKernelPlugin,也就是libNFKernelPlugin.so文件
 
+![IU~)QET}M8I%IF05C}UG0ZJ](https://github.com/yigao/NFShmServer/assets/5827943/2275c5fe-79cc-4e18-8d52-99e6f5226ba6)
+
+     服务器启动如下图:
 ![JQB)BCTNC8K (CY}~PZMO9A](https://github.com/yigao/NFShmServer/assets/5827943/c5ce10cb-5da0-4326-b229-e3761f583c08)
