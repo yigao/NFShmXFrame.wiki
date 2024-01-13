@@ -122,4 +122,4 @@ LoadPlugin =
 ![PZVXT@2{C6%R$A`NFPZV 22](https://github.com/yigao/NFShmServer/assets/5827943/070abd02-658d-49a5-8e26-c7596917ea86)
 
    会发现程序执行了NFTutorialShmObj都ResumeInit，并且共享内存的变量m_timerId和m_idCount都没有改变，依然是杀掉程序前的内容。而非共享内存的变量又重新开始了。这个就是共享内存热更的原理
-  * 如果你这时候使用--dynamic=NFTutorialPlugin来更新引擎，就更有趣了..............
+  * 如果你这时候使用--dynamic=NFTutorialPlugin来更新引擎，就更有趣了..............我试了下，然而并没有屌用，共享内存的代码没有更新。可以看出使用动态加载dll/so的方法来热更其实是一件危险的事。玩玩还可以，真用来更新程序，估计得完蛋。
