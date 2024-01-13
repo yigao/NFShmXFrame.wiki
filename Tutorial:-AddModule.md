@@ -154,4 +154,4 @@ int NFTutorialModule::OnTimer(uint32_t nTimerID)
 ![M$YNY_$CMP7$56HLHS5TEB9](https://github.com/yigao/NFShmServer/assets/5827943/2b5ff8c2-ce44-4132-b047-114a6517e430)
 
 
-  * 这里的热更只是演示，玩玩看，其实是无法用来实际的服务器开发中的。
+  * 这里的热更只是演示，玩玩看，其实是无法用来实际的服务器开发中的. 注意这里的idcount的计算被重置了，因为整个引擎被删除，后来又重新加载了
