@@ -94,6 +94,7 @@ bool NFTutorialPlugin::InitShmObjectRegister()
 	REGISTER_SINGLETON_SHM_OBJ(NFTutorialShmObj);//
 	return true;
 }
+```
   * 在Plugin.lua文件里加入共享内存引擎
 ```
 require "Common"
@@ -118,5 +119,7 @@ LoadPlugin =
 ![`@37CKQHH$3W _93~XKNNT1](https://github.com/yigao/NFShmServer/assets/5827943/7b83ad3b-73a6-4ade-b02c-bbc1729a0eb0)
     会发现程序执行了NFTutorialShmObj的CreateInit, 然后执行了定时器
   * Ctrl+C杀掉程序， 修改代码(只要不修改共享内存类的数据结构)，编译成功后,重新执行./NFPluginLoader --Plugin=../../TutorialPlugin --Server=TutorialAllServer --ID=1.13.2.3
-![V6HRRNSC6_HGYUE~K}7LH`Y](https://github.com/yigao/NFShmServer/assets/5827943/16729c18-21ab-4c5f-810f-9008f03fabbc)
+![PZVXT@2{C6%R$A`NFPZV 22](https://github.com/yigao/NFShmServer/assets/5827943/070abd02-658d-49a5-8e26-c7596917ea86)
+
    会发现程序执行了NFTutorialShmObj都ResumeInit，并且共享内存的变量m_timerId和m_idCount都没有改变，依然是杀掉程序前的内容。而非共享内存的变量又重新开始了。这个就是共享内存热更的原理
+  * 如果你这时候使用--dynamic=NFTutorialPlugin来更新引擎，就更有趣了..............
