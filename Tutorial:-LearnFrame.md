@@ -6,7 +6,7 @@
 ## NFShmFrame的代码目录
 ### NFrame 架构层代码 可以单独存在
 * [**NFPluginLoader 服务器的插件加载引擎**](https://github.com/yigao/NFShmServer/wiki/Chapter-1:NFPluginLoader,Plugin,Module)
-* [**NFCommPlugin 构建服务器大厦的基础引擎**](https://github.com/yigao/NFShmServer/wiki/NFCommPlugin)
+* [**NFCommPlugin 构建服务器大厦的基础引擎**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-NFCommPlugin)
 ### NFServer 服务器框架层 依赖架构层，构建一个分布式的服务器框架
 * NFMasterServer           MasterServer负责对所有服务器管理
 * NFRouteAgentServer       一个单独物理机上的路由服务器，在一个物理机内部通讯采用共享内存通讯的情况下，实现不消耗任何IO资源的内部通信
