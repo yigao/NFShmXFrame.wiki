@@ -151,5 +151,7 @@ int NFTutorialModule::OnTimer(uint32_t nTimerID)
 }
 ```
   * 编译成功后，复制链贴--dynamic=NFTutorialPlugin, 在执行界面执行--dynamic=NFTutorialPlugin，然后点确定键, 就可以动态加载so，来热更代码：
-![FVLWE65F_C96PE`XRV7F8Z4](https://github.com/yigao/NFShmServer/assets/5827943/f4988a7a-6341-4ffa-a322-2ba2f3b077c6)
+![M$YNY_$CMP7$56HLHS5TEB9](https://github.com/yigao/NFShmServer/assets/5827943/2b5ff8c2-ce44-4132-b047-114a6517e430)
+
+
   * 这里的热更只是演示，玩玩看，其实是无法用来实际的服务器开发中的。
