@@ -4,6 +4,9 @@ Welcome to the NFShmServer wiki!
 * 有任何问题，欢迎加入QQ群 762414765 
 
 **Tutorial Chapters**:
+* [**Tutorial 1: 初步认识NFShmFrame架构**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-LearnFrame)
+
+**unity3d捕鱼demo**:
 
 * [**Tutorial 1: Compile NFShmServer 编译服务器**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-CompileNF)
 
