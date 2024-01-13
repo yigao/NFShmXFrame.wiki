@@ -5,6 +5,7 @@ Welcome to the NFShmServer wiki!
 
 **Tutorial Chapters**:
 * [**Tutorial 1: 初步认识NFShmFrame架构**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-LearnFrame)
+* [**Tutorial 2: 初步使用NFShmFrame架构**](https://github.com/yigao/NFShmServer/wiki/Tutorial:-UseFrame)
 
 **unity3d捕鱼demo**:
 
