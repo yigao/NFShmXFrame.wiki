@@ -21,3 +21,71 @@
 
      服务器启动如下图:
 ![JQB)BCTNC8K (CY}~PZMO9A](https://github.com/yigao/NFShmServer/assets/5827943/c5ce10cb-5da0-4326-b229-e3761f583c08)
+
+## 添加新的引擎代码
+  * 在src/NFTest目录下创建NFTutorialPlugin, 并在NFTest/CMakeLists.txt里添加ADD_SUBDIRECTORY("NFNFTutorialPlugin")
+```
+CMAKE_MINIMUM_REQUIRED(VERSION 2.8)
+
+ADD_SUBDIRECTORY("NFTestPlugin")
+ADD_SUBDIRECTORY("NFTutorialPlugin")
+```
+
+  * NFTutorialPlugin目录下，添加CMakeLists.txt文件
+```CMAKE_MINIMUM_REQUIRED(VERSION 2.8)
+PROJECT(NFTutorialPlugin)
+
+AUX_SOURCE_DIRECTORY(./ SRC)
+
+if (CMAKE_BUILD_TYPE STREQUAL "Release")
+	SET(LIBRARY_OUTPUT_PATH "${CMAKE_SOURCE_DIR}/Build/Lib/Release")
+	ADD_LIBRARY( ${PROJECT_NAME} STATIC ${SRC} )
+elseif(CMAKE_BUILD_TYPE STREQUAL "Debug")
+	SET(LIBRARY_OUTPUT_PATH "${CMAKE_SOURCE_DIR}/Build/Lib/Debug")
+	ADD_LIBRARY( ${PROJECT_NAME} STATIC ${SRC} )
+elseif (CMAKE_BUILD_TYPE STREQUAL "DynamicRelease")
+	SET(LIBRARY_OUTPUT_PATH "${CMAKE_SOURCE_DIR}/Install/Bin/Dynamic_Release")
+	ADD_LIBRARY( ${PROJECT_NAME} SHARED ${SRC} )
+	TARGET_LINK_LIBRARIES(${PROJECT_NAME})
+elseif(CMAKE_BUILD_TYPE STREQUAL "DynamicDebug")
+	SET(LIBRARY_OUTPUT_PATH "${CMAKE_SOURCE_DIR}/Install/Bin/Dynamic_Debug")
+	ADD_LIBRARY( ${PROJECT_NAME} SHARED ${SRC} )
+	TARGET_LINK_LIBRARIES(${PROJECT_NAME})
+endif()
+```
+  * NFTutorialPlugin目录下，添加NFTutorialPlugin.h文件
+```
+// -------------------------------------------------------------------------
+//    @FileName         :    NFTutorialPlugin.h
+//    @Author           :    gaoyi
+//    @Date             :    24-1-13
+//    @Email			:    445267987@qq.com
+//    @Module           :    NFTutorialPlugin
+//
+// -------------------------------------------------------------------------
+
+#pragma once
+
+#include "NFComm/NFPluginModule/NFIPlugin.h"
+#include "NFComm/NFPluginModule/NFIPluginManager.h"
+
+//////////////////////////////////////////////////////////////////////////
+class NFTutorialPlugin : public NFIPlugin
+{
+public:
+    explicit NFTutorialPlugin(NFIPluginManager* p):NFIPlugin(p)
+    {
+
+    }
+
+    virtual int GetPluginVersion();
+
+    virtual std::string GetPluginName();
+
+    virtual void Install();
+
+    virtual void Uninstall();
+
+    virtual bool InitShmObjectRegister() override;
+};
+```
