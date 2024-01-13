@@ -119,3 +119,21 @@ bool NFTutorialPlugin::InitShmObjectRegister()
 }
 
 ```
+  * 执行新的编译，编译成功后会新加一个so文件。 找到TutorialPlugin下的Plugin.lua文件，添加"NFTutorialPlugin"
+```
+require "Common"
+
+LoadPlugin =
+{
+	TutorialAllServer = {
+		ServerPlugins = {
+			-------------------------
+			-----基础框架引擎-------------
+			"NFKernelPlugin",
+		};
+		ServerType = NF_ST_NONE;
+	},
+}
+```
+  * 重新执行./NFPluginLoader --Plugin=../../TutorialPlugin --Server=TutorialAllServer --ID=1.13.2.3
+    会有[WARNING | 2024-01-13 14:59:25.638] | [NFCDynLib.cpp:40:Load] | [SystemLog:0] | LoadPlugin:libNFTutorialPlugin.so的打印，说明加载成功
