@@ -46,4 +46,4 @@ Welcome to the NFShmServer wiki!
 -------
 
 **服务器性能优化**:
-* [**Chapter 1: Tcp性能优化**](https://github.com/yigao/NFShmServer/wiki/Chapter-1:Tcp)
+* [**Chapter 1: 通信性能优化**](https://github.com/yigao/NFShmServer/wiki/Chapter-1:Tcp,BUS)
